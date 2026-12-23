@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\BACK-MAG.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\BACK-MAG.dir/objects.a @CMakeFiles\BACK-MAG.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\BACK-MAG.dir/objects.a -Wl,--no-whole-archive -o ..\BACK-MAG.exe -Wl,--out-implib,libBACK-MAG.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\BACK-MAG.dir\linkLibs.rsp
