@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/back_byte_logo.png</file>
+        <file>img/welcome_bg.jpg</file>
+        <file>img/folder.png</file>
+        <file>img/file.png</file>
+    </qresource>
+</RCC>

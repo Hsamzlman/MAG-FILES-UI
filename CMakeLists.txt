@@ -1,6 +1,8 @@
 cmake_minimum_required(VERSION 3.19)
 project(MAG-files-back_byte LANGUAGES CXX)
 
+set(CMAKE_AUTORCC ON)
+
 find_package(Qt6 6.5 REQUIRED COMPONENTS Core Widgets)
 
 qt_standard_project_setup()
@@ -11,6 +13,7 @@ qt_add_executable(MAG-files-back_byte
     mainwindow.cpp
     mainwindow.h
     mainwindow.ui
+    images.qrc
 )
 
 target_link_libraries(MAG-files-back_byte
@@ -20,7 +23,7 @@ target_link_libraries(MAG-files-back_byte
 )
 
 install(TARGETS MAG-files-back_byte
-    BUNDLE  DESTINATION .
+    BUNDLE DESTINATION .
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
 )

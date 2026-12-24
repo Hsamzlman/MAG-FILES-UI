@@ -7,69 +7,16 @@
     <x>0</x>
     <y>0</y>
     <width>1328</width>
-    <height>790</height>
+    <height>893</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
   </property>
-  <property name="styleSheet">
-   <string notr="true">QMainWindow,
-QMainWindow &gt; QWidget,
-QMainWindow QWidget#centralwidget {
-    background-color: #101C17;
-    color: #F0F3EF;
-}
-
-QFrame {
-    background-color: #17251D;
-    color: #F0F3EF;
-    border: 1px solid #304638;
-    border-radius: 12px;
-}
-
-QTreeWidget {
-    background-color: #17251D;
-    color: #F0F3EF;
-    border: none;
-}
-
-QLineEdit {
-    background-color: #26382D;
-    color: #F0F3EF;
-}</string>
-  </property>
   <widget class="QWidget" name="centralwidget">
-   <property name="styleSheet">
-    <string notr="true">QWidget#centralwidget {
-    background-color: #101C17;
-}
-
-QFrame#topFrame,
-QFrame#toolbarFrame,
-QFrame#contentFrame {
-    background-color: #17251D;
-    border: 1px solid #304638;
-    border-radius: 14px;
-}</string>
-   </property>
    <layout class="QHBoxLayout" name="horizontalLayout_4">
     <item>
      <widget class="QFrame" name="frame">
-      <property name="styleSheet">
-       <string notr="true">QMainWindow#MainWindow {
-    background-color: #101C17;
-}
-
-QMainWindow#MainWindow QWidget#centralwidget {
-    background-color: #101C17;
-    color: #F0F3EF;
-}
-
-QMainWindow#MainWindow::separator {
-    background-color: #304638;
-}</string>
-      </property>
       <property name="frameShape">
        <enum>QFrame::Shape::StyledPanel</enum>
       </property>
@@ -91,13 +38,6 @@ QMainWindow#MainWindow::separator {
            <height>65</height>
           </size>
          </property>
-         <property name="styleSheet">
-          <string notr="true">QFrame#topFrame {
-    background-color: #17251D;
-    border: 1px solid #304638;
-    border-radius: 12px;
-}</string>
-         </property>
          <property name="frameShape">
           <enum>QFrame::Shape::StyledPanel</enum>
          </property>
@@ -107,22 +47,6 @@ QMainWindow#MainWindow::separator {
          <layout class="QHBoxLayout" name="horizontalLayout_2">
           <item>
            <widget class="QPushButton" name="searchbtn">
-            <property name="styleSheet">
-             <string notr="true">QPushButton {
-    background-color: #B7F34A;
-    border: none;
-    border-radius: 10px;
-    padding: 8px;
-}
-
-QPushButton:hover {
-    background-color: #A4DF35;
-}
-
-QPushButton:pressed {
-    background-color: #8FC52B;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -133,43 +57,10 @@ QPushButton:pressed {
           </item>
           <item>
            <widget class="QLineEdit" name="searchInput">
-            <property name="styleSheet">
-             <string notr="true">QLineEdit#searchInput {
-    background-color: #26382D;
-    color: #EAF5EC;
-    border: 1px solid #405B48;
-    border-radius: 9px;
-    padding: 8px 12px;
-    font-size: 14px;
-    selection-background-color: #B7F34A;
-}
-
-QLineEdit#searchInput:focus {
-    border: 1px solid #B7F34A;
-}
-
-QLineEdit#searchInput::placeholder {
-    color: #9BAF9F;
-}</string>
-            </property>
            </widget>
           </item>
           <item>
            <widget class="QLineEdit" name="pathInput">
-            <property name="styleSheet">
-             <string notr="true">QLineEdit#pathInput {
-    background-color: #1D2D23;
-    color: #B7F34A;
-    border: 1px solid #405B48;
-    border-radius: 9px;
-    padding: 8px 12px;
-    font-size: 14px;
-}
-
-QLineEdit#pathInput:focus {
-    border: 1px solid #B7F34A;
-}</string>
-            </property>
             <property name="text">
              <string>Computer</string>
             </property>
@@ -180,22 +71,6 @@ QLineEdit#pathInput:focus {
           </item>
           <item>
            <widget class="QPushButton" name="homeButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#homeButton {
-    background-color: #B7F34A;
-    border: none;
-    border-radius: 10px;
-    padding: 8px;
-}
-
-QPushButton#homeButton:hover {
-    background-color: #A4DF35;
-}
-
-QPushButton#homeButton:pressed {
-    background-color: #8FC52B;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -221,13 +96,6 @@ QPushButton#homeButton:pressed {
            <height>65</height>
           </size>
          </property>
-         <property name="styleSheet">
-          <string notr="true">QFrame#toolbarFrame {
-    background-color: #17251D;
-    border: 1px solid #304638;
-    border-radius: 12px;
-}</string>
-         </property>
          <property name="frameShape">
           <enum>QFrame::Shape::StyledPanel</enum>
          </property>
@@ -237,20 +105,6 @@ QPushButton#homeButton:pressed {
          <layout class="QHBoxLayout" name="horizontalLayout_3">
           <item>
            <widget class="QPushButton" name="backButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#backButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#backButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -261,20 +115,6 @@ QPushButton#backButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="createButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#createButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#createButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -285,20 +125,6 @@ QPushButton#createButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="renameButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#renameButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#renameButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -309,20 +135,6 @@ QPushButton#renameButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="copyButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#copyButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#copyButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -333,20 +145,6 @@ QPushButton#copyButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="moveButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#moveButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#moveButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -357,20 +155,6 @@ QPushButton#moveButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="deleteButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#deleteButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#deleteButton:hover {
-    background-color: #D94B4B;
-    color: white;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -381,20 +165,6 @@ QPushButton#deleteButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="refreshButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#refreshButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#refreshButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -405,20 +175,6 @@ QPushButton#refreshButton:hover {
           </item>
           <item>
            <widget class="QPushButton" name="treeButton">
-            <property name="styleSheet">
-             <string notr="true">QPushButton#treeButton {
-    background-color: #2B3530;
-    color: #F0F3EF;
-    border: 1px solid #405B48;
-    border-radius: 8px;
-    padding: 8px 16px;
-}
-
-QPushButton#treeButton:hover {
-    background-color: #B7F34A;
-    color: #101C17;
-}</string>
-            </property>
             <property name="text">
              <string/>
             </property>
@@ -444,19 +200,6 @@ QPushButton#treeButton:hover {
            <height>300</height>
           </size>
          </property>
-         <property name="styleSheet">
-          <string notr="true">QFrame#contentFrame {
-    background-color: qlineargradient(
-        x1: 0, y1: 0,
-        x2: 1, y2: 1,
-        stop: 0 #172D20,
-        stop: 0.5 #10251A,
-        stop: 1 #0B1710
-    );
-    border: 1px solid #405B48;
-    border-radius: 16px;
-}</string>
-         </property>
          <property name="frameShape">
           <enum>QFrame::Shape::StyledPanel</enum>
          </property>
@@ -478,28 +221,6 @@ QPushButton#treeButton:hover {
               <height>16777215</height>
              </size>
             </property>
-            <property name="styleSheet">
-             <string notr="true">QFrame {
-    background-color: qlineargradient(
-        x1: 0, y1: 0,
-        x2: 1, y2: 1,
-        stop: 0 #203D2B,QLabel#drivesTitle {
-    color: #A8E6A3;
-    background-color: transparent;
-    border: none;
-    padding: 12px 8px;
-    font-family: &quot;Segoe UI&quot;;
-    font-size: 19px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-}
-        stop: 0.55 #172B20,
-        stop: 1 #101D16
-    );
-    border: 1px solid #52734F;
-    border-radius: 14px;
-}</string>
-            </property>
             <property name="frameShape">
              <enum>QFrame::Shape::StyledPanel</enum>
             </property>
@@ -509,17 +230,6 @@ QPushButton#treeButton:hover {
             <layout class="QVBoxLayout" name="verticalLayout">
              <item>
               <widget class="QLabel" name="label">
-               <property name="styleSheet">
-                <string notr="true">QLabel#drivesTitle {
-    color: #A8E6A3;
-    background-color: transparent;
-    border: none;
-    font-family: &quot;Segoe UI&quot;;
-    font-size: 19px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
-}</string>
-               </property>
                <property name="text">
                 <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-size:14pt; font-weight:700; font-style:italic;&quot;&gt;Drives&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;
 </string>
@@ -531,54 +241,6 @@ QPushButton#treeButton:hover {
              </item>
              <item>
               <widget class="QTreeWidget" name="drivesTree">
-               <property name="styleSheet">
-                <string notr="true">QTreeWidget#drivesTree {
-    background-color: transparent;
-    border: none;
-    outline: none;
-    color: #F0F3EF;
-    font-family: &quot;Segoe UI&quot;;
-    font-size: 14px;
-    font-weight: 600;
-    padding: 10px;
-    show-decoration-selected: 1;
-}
-
-/* بطاقة القرص */
-QTreeWidget#drivesTree::item {
-    background-color: rgba(183, 243, 74, 18);
-    color: #EAF5EC;
-    border: 1px solid #405B48;
-    border-radius: 11px;
-    padding: 12px;
-    margin: 7px 4px;
-}
-
-/* عند مرور المؤشر */
-QTreeWidget#drivesTree::item:hover {
-    background-color: rgba(183, 243, 74, 35);
-    border: 1px solid #8CBF50;
-    color: #FFFFFF;
-}
-
-/* عند تحديد القرص */
-QTreeWidget#drivesTree::item:selected {
-    background-color: rgba(183, 243, 74, 55);
-    border: 1px solid #B7F34A;
-    color: #B7F34A;
-}
-
-/* خلفية شفافة لمنطقة العرض */
-QTreeWidget#drivesTree QWidget {
-    background-color: transparent;
-}
-
-/* خطوط الشجرة */
-QTreeWidget#drivesTree::branch {
-    background-color: transparent;
-    border: none;
-}</string>
-               </property>
                <property name="headerHidden">
                 <bool>true</bool>
                </property>
@@ -604,19 +266,8 @@ QTreeWidget#drivesTree::branch {
           </item>
           <item>
            <widget class="QFrame" name="filesFrame">
-            <property name="styleSheet">
-             <string notr="true">QFrame#filesFrame {
-    background-color: qlineargradient(
-        x1: 0, y1: 0,
-        x2: 1, y2: 1,
-        stop: 0 #304638,
-        stop: 0.35 #26382D,
-        stop: 0.70 #1B2A21,
-        stop: 1 #101C17
-    );
-    border: 1px solid #52734F;
-    border-radius: 14px;
-}</string>
+            <property name="statusTip">
+             <string>0</string>
             </property>
             <property name="frameShape">
              <enum>QFrame::Shape::StyledPanel</enum>
@@ -627,43 +278,11 @@ QTreeWidget#drivesTree::branch {
             <widget class="QListWidget" name="filesList">
              <property name="geometry">
               <rect>
-               <x>0</x>
-               <y>44</y>
-               <width>1031</width>
+               <x>-9</x>
+               <y>45</y>
+               <width>1051</width>
                <height>502</height>
               </rect>
-             </property>
-             <property name="styleSheet">
-              <string notr="true">QListWidget#filesList {
-    background-color: transparent;
-    border: 1px solid #8F8148;
-    border-radius: 14px;
-    padding: 12px;
-    outline: none;
-    color: #F0F3EF;
-    font-family: &quot;Segoe UI&quot;;
-    font-size: 14px;
-}
-
-QListWidget#filesList::item {
-    background-color: rgba(183, 243, 74, 12);
-    color: #EAF5EC;
-    border: 1px solid #405B48;
-    border-radius: 10px;
-    padding: 8px;
-    margin: 6px;
-}
-
-QListWidget#filesList::item:hover {
-    background-color: rgba(183, 243, 74, 28);
-    border: 1px solid #B7F34A;
-}
-
-QListWidget#filesList::item:selected {
-    background-color: rgba(183, 243, 74, 45);
-    border: 1px solid #D6C16A;
-    color: #D8F58B;
-}</string>
              </property>
              <property name="iconSize">
               <size>
@@ -731,9 +350,101 @@ QListWidget#filesList::item:selected {
               </property>
              </item>
             </widget>
+            <widget class="QLabel" name="filesTitle">
+             <property name="geometry">
+              <rect>
+               <x>10</x>
+               <y>0</y>
+               <width>151</width>
+               <height>41</height>
+              </rect>
+             </property>
+             <property name="text">
+              <string>Folders &amp; Files</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignmentFlag::AlignCenter</set>
+             </property>
+            </widget>
            </widget>
           </item>
          </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QFrame" name="foldersCountLabel">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>45</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>45</height>
+          </size>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <widget class="QLabel" name="foldersCountLabel_2">
+          <property name="geometry">
+           <rect>
+            <x>20</x>
+            <y>10</y>
+            <width>101</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>10</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <property name="text">
+           <string>Folders: 0</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+          </property>
+         </widget>
+         <widget class="QLabel" name="filesCountLabel">
+          <property name="geometry">
+           <rect>
+            <x>132</x>
+            <y>10</y>
+            <width>111</width>
+            <height>31</height>
+           </rect>
+          </property>
+          <property name="font">
+           <font>
+            <family>Segoe UI</family>
+            <pointsize>11</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="styleSheet">
+           <string notr="true"/>
+          </property>
+          <property name="text">
+           <string>FIles: 0</string>
+          </property>
+         </widget>
         </widget>
        </item>
       </layout>
